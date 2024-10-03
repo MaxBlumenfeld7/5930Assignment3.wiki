@@ -22,5 +22,11 @@ http://127.0.0.1:5000/predict
 6a. run the app.py file in the part2 folder. 
 6b. navigate in browser to http://127.0.0.1:5000/predict. the link can also be found in the first line of the app.log file
 6c. enter some words for prediction
-7. JOHN ADD INSTRUCTIONS HERE FOR APPENDIX
+7. the following steps are for the appendix
+7a. the server.py file must have the model.py folder within the Appendix folder
+7b. first run the server.py in a separate execution window from the client.py
+7c. then run the client.py file, the output should be the following
+
+{'prediction': 0}
+
 
