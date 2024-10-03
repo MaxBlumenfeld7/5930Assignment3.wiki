@@ -8,9 +8,9 @@
 5c. run App.py file and navigate to http://127.0.0.1:5000 to see "Hello, World!"
 5d. paste the follow text to test the file with curl
 
-curl -X POST -H "Content-Type: application/json" \
--d '{"features":[5.1, 3.5, 1.4, 0.2]}' \
-http://127.0.0.1:5000/predict
+> curl -X POST -H "Content-Type: application/json" \
+> -d '{"features":[5.1, 3.5, 1.4, 0.2]}' \
+> http://127.0.0.1:5000/predict
 
 5e. The output should be
 
